@@ -2,7 +2,7 @@
 
 ## Current status
 
-The Stage 3 inventories and deterministic structural validator are present for `1.0.0-rc.1`. No model activation, behavior, golden-path, external beta, or marketplace result is claimed. The real Codex host was unavailable in the implementation environment, so every live compatibility operation remains **untested** and the Stage 3 exit gate remains open.
+The Stage 3 inventories and deterministic structural validator are present for `1.0.0-rc.1`. Exploratory Codex CLI activation, starter-prompt, safety, and lifecycle observations are recorded in `tests/results/2026-12-04-stage-3-followup.md`. They are not clean-profile or complete Stage 3 evidence: the activation run was partial, an unrelated plugin contaminated starter-prompt routing, and the isolated-profile login was not completed. Every compatibility row remains untested and the Stage 3 exit gate remains open.
 
 See `docs/compatibility.md`, `tests/results/`, and the pull request checks for observed outcomes. Package contents, marketplace metadata, starter-prompt metadata, and structural checks are not evidence of host discovery, routing, or behavior.
 

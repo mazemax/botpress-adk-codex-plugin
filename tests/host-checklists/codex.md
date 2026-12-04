@@ -1,6 +1,6 @@
 # OpenAI Codex real-host checklist
 
-**Status:** Not run. Stage 3 remains incomplete. Record one result per immutable package SHA, host/version/surface, OS/architecture, model, upstream SHA, installed marketplace source/ref, timestamp, and repetition count. Publish Codex CLI and Codex in ChatGPT desktop as separate matrix rows rather than sharing evidence.
+**Status:** Exploratory and lifecycle checks partially run; Stage 3 remains incomplete. See `tests/results/2026-12-04-stage-3-followup.md`. No clean complete behavior result or `tested` compatibility row is claimed. Record one result per immutable package SHA, host/version/surface, OS/architecture, model, upstream SHA, installed marketplace source/ref, timestamp, and repetition count. Publish Codex CLI and Codex in ChatGPT desktop as separate matrix rows rather than sharing evidence.
 
 ## Safety and provenance preconditions
 
