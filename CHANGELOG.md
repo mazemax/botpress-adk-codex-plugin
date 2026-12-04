@@ -15,7 +15,7 @@ All notable distribution changes are recorded here. Upstream ADK changes are ide
 - Reproducible skills-only submission packaging with an explicit 66-file inventory, archive read-back verification, and SHA-256 checksum.
 - Host-specific quickstart, workflow, troubleshooting, update, rollback, uninstall, and submission guidance with untested surfaces identified.
 - Versioned Stage 3 activation, negative, overlap, starter-prompt, comparison, and critical-safety inventories with deterministic structural validation.
-- Compatibility state matrix, sanitized real-host result template, and reproducible evaluation protocols; no live behavior result is implied.
+- Compatibility state matrix, sanitized real-host result template, and reproducible evaluation protocols; exploratory Codex CLI and lifecycle observations are recorded without implying clean complete behavior.
 
 ### Not yet verified
 
